@@ -87,7 +87,6 @@ export default function ProductEditModal({ product, onSave, onClose, onDelete })
           />
         </div>
 
-        {/* --- КОЛЬОРИ --- */}
         <div className="mt-6">
           <h3 className="font-semibold mb-2 text-[#c5a356]">Кольори</h3>
           <div className="flex gap-2 mb-3">

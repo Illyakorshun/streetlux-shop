@@ -22,12 +22,10 @@ export default function Header() {
   return (
     <header className="bg-[#0b0b0b] text-white py-4 border-b border-zinc-800 sticky top-0 z-50">
       <div className="container-page flex justify-between items-center flex-wrap gap-4">
-        {/* --- ЛОГО --- */}
         <Link to="/" className="text-2xl font-extrabold tracking-wide">
           STREET<span className="text-[#c5a356]">LUX</span>
         </Link>
 
-        {/* --- НАВІГАЦІЯ --- */}
         <nav className="hidden md:flex gap-6 text-sm font-semibold">
           <Link
             to="/"
@@ -46,9 +44,7 @@ export default function Header() {
           <Link to="/about" className="hover:text-[#c5a356]">Про нас</Link>
         </nav>
 
-        {/* --- ПРАВО --- */}
         <div className="flex items-center gap-4">
-          {/* --- Пошук --- */}
           <form onSubmit={handleSearch} className="relative hidden sm:block">
             <input
               type="text"
@@ -65,7 +61,6 @@ export default function Header() {
             </button>
           </form>
 
-          {/* --- Кошик з лічильником --- */}
           <Link to="/cart" className="relative hover:text-[#c5a356] text-2xl">
             🛒
             {totalCount > 0 && (
@@ -75,7 +70,6 @@ export default function Header() {
             )}
           </Link>
 
-          {/* --- АВТОРИЗАЦІЯ --- */}
           {!user && (
             <Link
               to="/login"
